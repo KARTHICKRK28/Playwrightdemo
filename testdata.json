@@ -1,0 +1,18 @@
+{
+
+    "username": "mukesh@gmail.com",
+    "password": "admin@123",
+    "name": "Karthick",
+    "age": 30,
+    "interests": [
+        "Testing",
+        "Java",
+        "AWS"
+    ],
+    "address": {
+        "street": "123 Main St",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zip": "600001"
+    }
+}
