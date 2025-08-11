@@ -26,7 +26,7 @@ test("Verifying the negative number comparison", async ({ page }) => {
   expect(false).toBeFalsy();
 });
 
-test.only("Verifying swagger titile", async ({ page }) => {
+test("Verifying swagger titile", async ({ page }) => {
   await page.goto(
     "https://dstvstore-headless-qa.azurewebsites.net/api/index.html"
   );
